@@ -1,0 +1,3 @@
+# Source inventory
+
+Assembled from the supplied OneDrive `outputs` folder. The video and audio files, wallpaper/thumbnail collections, unrelated EVC2 flood paper, and duplicate EVC3 PDF were not copied. The canonical 15-epoch run was selected from `upload/`; its six combined NumPy arrays are byte-identical to `Deforestation_Siamese_CNN/2_Processed_data/patches_128/`. The second Desktop project contained only a partial alternate preparation notebook and empty model/results folders, so it was not used as the canonical implementation. Older 50-epoch metrics and three older checkpoints are retained under `previous_project_snapshot` folders.

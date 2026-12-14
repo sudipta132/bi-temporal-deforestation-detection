@@ -1,0 +1,22 @@
+# OSCD is present locally, but is not included in Git until redistribution terms are confirmed.
+/1_Dataset/Raw data/OSCD/
+
+# Large derived image and patch arrays remain local.
+*.npy
+*.npz
+*.tif
+
+# Notebook and Python working files
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local training logs
+lightning_logs/
+runs/
+
+# Manuscript/supporting PDFs stay local until publication rights are confirmed.
+/4_Manuscript/*.pdf
+/4_Manuscript/supporting/*.pdf

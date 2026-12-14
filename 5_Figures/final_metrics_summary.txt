@@ -1,0 +1,9 @@
+Final Siamese CNN Change Detection Results
+=========================================
+
+best_epoch: 9
+best_val_iou: 0.15088711575501496
+test_loss: 1.7373
+test_accuracy: 0.9027
+test_iou: 0.2651
+test_f1: 0.4013

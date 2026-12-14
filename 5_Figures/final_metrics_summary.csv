@@ -1,0 +1,2 @@
+best_epoch,best_val_iou,test_loss,test_accuracy,test_iou,test_f1
+9,0.15088711575501496,1.7373,0.9027,0.2651,0.4013
